@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="598" height="44" viewBox="0 0 598 44" role="img" aria-labelledby="title">
+  <title id="title">Java, Spring Boot, C#, Docker, Linux</title>
+  <defs>
+    <linearGradient id="chip" x2="0" y2="1"><stop stop-color="#172D48"/><stop offset="1" stop-color="#0B1423"/></linearGradient>
+  </defs>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" font-weight="620" fill="#DCEFFF">
+    <rect x="0.5" y="2.5" width="101" height="38" rx="19" fill="url(#chip)" stroke="#2B4B66"/>
+    <circle cx="18" cy="22" r="3" fill="#69DBFF"/>
+    <text x="30" y="28">Java</text>
+    <rect x="114.5" y="2.5" width="146" height="38" rx="19" fill="url(#chip)" stroke="#2B4B66"/>
+    <circle cx="132" cy="22" r="3" fill="#69DBFF"/>
+    <text x="144" y="28">Spring Boot</text>
+    <rect x="273.5" y="2.5" width="84" height="38" rx="19" fill="url(#chip)" stroke="#2B4B66"/>
+    <circle cx="291" cy="22" r="3" fill="#69DBFF"/>
+    <text x="303" y="28">C#</text>
+    <rect x="370.5" y="2.5" width="111" height="38" rx="19" fill="url(#chip)" stroke="#2B4B66"/>
+    <circle cx="388" cy="22" r="3" fill="#69DBFF"/>
+    <text x="400" y="28">Docker</text>
+    <rect x="494.5" y="2.5" width="103" height="38" rx="19" fill="url(#chip)" stroke="#2B4B66"/>
+    <circle cx="512" cy="22" r="3" fill="#69DBFF"/>
+    <text x="524" y="28">Linux</text>
+  </g>
+</svg>

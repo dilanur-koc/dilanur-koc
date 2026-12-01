@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="326" viewBox="0 0 720 326" role="img" aria-labelledby="title desc">
+  <title id="title">Most Used Languages</title>
+  <desc id="desc">Repository snapshot. Java 50.96%, HTML 19.86%, Python 16.42%, C# 11.39%, JavaScript 0.81%, T-SQL 0.55%.</desc>
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#08111F"/><stop offset="1" stop-color="#10172C"/>
+    </linearGradient>
+    <radialGradient id="ambient" cx=".61" cy="0" r=".78">
+      <stop stop-color="#153D69" stop-opacity=".64"/><stop offset="1" stop-color="#153D69" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="border" x2="1" y2="1">
+      <stop stop-color="#2A6484"/><stop offset="1" stop-color="#292D50"/>
+    </linearGradient>
+    <linearGradient id="bar0" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#78EEFF"/><stop offset="1" stop-color="#237ED3"/></linearGradient>
+    <linearGradient id="bar1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#65D9FF"/><stop offset="1" stop-color="#246DBD"/></linearGradient>
+    <linearGradient id="bar2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#68CEFC"/><stop offset="1" stop-color="#3868CE"/></linearGradient>
+    <linearGradient id="bar3" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#82B8FF"/><stop offset="1" stop-color="#4E5DD5"/></linearGradient>
+    <linearGradient id="bar4" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#A1B4FF"/><stop offset="1" stop-color="#625ED4"/></linearGradient>
+    <linearGradient id="bar5" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#BBB8FF"/><stop offset="1" stop-color="#675AC5"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="718" height="324" rx="20" fill="url(#panel)" stroke="url(#border)"/>
+  <rect x="2" y="2" width="716" height="322" rx="19" fill="url(#ambient)"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="30" y="41" fill="#F0F8FF" font-size="25" font-weight="680">Most Used Languages</text>
+    <text x="31" y="65" fill="#9DB5CF" font-size="14">Repository snapshot</text>
+    <g fill="#8FA7C1" font-size="14" text-anchor="end">
+      <text x="71" y="110">60%</text>
+      <text x="71" y="158">40%</text>
+      <text x="71" y="206">20%</text>
+      <text x="71" y="254">0%</text>
+    </g>
+    <g stroke="#83BEED" stroke-opacity=".20">
+      <path d="M85 105H682" stroke-dasharray="4 6"/>
+      <path d="M85 153H682" stroke-dasharray="4 6"/>
+      <path d="M85 201H682" stroke-dasharray="4 6"/>
+      <path d="M85 249H682"/>
+    </g>
+    <g>
+      <path d="M158 126.7l11 -7V242l-11 7Z" fill="#237ED3" opacity=".67"/>
+      <rect x="112" y="126.7" width="46" height="122.30" fill="url(#bar0)"/>
+      <path d="M112 126.7l11 -7h46l-11 7Z" fill="#78EEFF"/>
+      <path d="M112 126.7H158" stroke="#D9FAFF" stroke-opacity=".65"/>
+      <g text-anchor="middle">
+        <text x="139" y="111" fill="#D8EDFF" font-size="18" font-weight="600">50.96%</text>
+        <text x="139" y="288" fill="#ABC5DE" font-size="18" font-weight="600">Java</text>
+      </g>
+    </g>
+    <g>
+      <path d="M257 201.34l11 -7V242l-11 7Z" fill="#246DBD" opacity=".67"/>
+      <rect x="211" y="201.34" width="46" height="47.66" fill="url(#bar1)"/>
+      <path d="M211 201.34l11 -7h46l-11 7Z" fill="#65D9FF"/>
+      <path d="M211 201.34H257" stroke="#D9FAFF" stroke-opacity=".65"/>
+      <g text-anchor="middle">
+        <text x="238" y="185" fill="#D8EDFF" font-size="18" font-weight="600">19.86%</text>
+        <text x="238" y="288" fill="#ABC5DE" font-size="18" font-weight="600">HTML</text>
+      </g>
+    </g>
+    <g>
+      <path d="M356 209.59l11 -7V242l-11 7Z" fill="#3868CE" opacity=".67"/>
+      <rect x="310" y="209.59" width="46" height="39.41" fill="url(#bar2)"/>
+      <path d="M310 209.59l11 -7h46l-11 7Z" fill="#68CEFC"/>
+      <path d="M310 209.59H356" stroke="#D9FAFF" stroke-opacity=".65"/>
+      <g text-anchor="middle">
+        <text x="337" y="194" fill="#D8EDFF" font-size="18" font-weight="600">16.42%</text>
+        <text x="337" y="288" fill="#ABC5DE" font-size="18" font-weight="600">Python</text>
+      </g>
+    </g>
+    <g>
+      <path d="M455 221.66l11 -7V242l-11 7Z" fill="#4E5DD5" opacity=".67"/>
+      <rect x="409" y="221.66" width="46" height="27.34" fill="url(#bar3)"/>
+      <path d="M409 221.66l11 -7h46l-11 7Z" fill="#82B8FF"/>
+      <path d="M409 221.66H455" stroke="#D9FAFF" stroke-opacity=".65"/>
+      <g text-anchor="middle">
+        <text x="436" y="206" fill="#D8EDFF" font-size="18" font-weight="600">11.39%</text>
+        <text x="436" y="288" fill="#ABC5DE" font-size="18" font-weight="600">C#</text>
+      </g>
+    </g>
+    <g>
+      <path d="M554 247.06l11 -7V242l-11 7Z" fill="#625ED4" opacity=".67"/>
+      <rect x="508" y="247.06" width="46" height="1.94" fill="url(#bar4)"/>
+      <path d="M508 247.06l11 -7h46l-11 7Z" fill="#A1B4FF"/>
+      <path d="M508 247.06H554" stroke="#D9FAFF" stroke-opacity=".65"/>
+      <g text-anchor="middle">
+        <text x="535" y="231" fill="#D8EDFF" font-size="18" font-weight="600">0.81%</text>
+        <text x="535" y="288" fill="#ABC5DE" font-size="18" font-weight="600">JavaScript</text>
+      </g>
+    </g>
+    <g>
+      <path d="M653 247.68l11 -7V242l-11 7Z" fill="#675AC5" opacity=".67"/>
+      <rect x="607" y="247.68" width="46" height="1.32" fill="url(#bar5)"/>
+      <path d="M607 247.68l11 -7h46l-11 7Z" fill="#BBB8FF"/>
+      <path d="M607 247.68H653" stroke="#D9FAFF" stroke-opacity=".65"/>
+      <g text-anchor="middle">
+        <text x="634" y="232" fill="#D8EDFF" font-size="18" font-weight="600">0.55%</text>
+        <text x="634" y="288" fill="#ABC5DE" font-size="18" font-weight="600">T-SQL</text>
+      </g>
+    </g>
+  </g>
+</svg>

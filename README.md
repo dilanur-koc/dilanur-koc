@@ -10,22 +10,13 @@
   <img src="lisa-blue-hair-3840x2160-27314.jpg" alt="Lisa" width="100%" />
 </p>
 
-
-#### Connect with me:
-<p align="left">
-  <a href="https://www.linkedin.com/in/dila-nur-ko%C3%A7-4399053a9" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-00f0ff?style=for-the-badge&logo=linkedin&logoColor=00f0ff&labelColor=000000" height="35" alt="LinkedIn" />
-  </a>
+<p>
+  <a href="https://www.linkedin.com/in/dila-nur-koc"><img src="assets/linkedin.svg" alt="LinkedIn" width="148" height="42" /></a>
+  <a href="https://github.com/dilanur-koc?tab=repositories"><img src="assets/repositories.svg" alt="GitHub repositories" width="186" height="42" /></a>
 </p>
 
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dilanur-koc&show_icons=true&theme=tokyonight&custom_title=GitHub%20Stats)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dilanur-koc&layout=compact&theme=tokyonight)
+![Most used languages, repository snapshot: Java 50.96%, HTML 19.86%, Python 16.42%, C# 11.39%, JavaScript 0.81%, T-SQL 0.55%](assets/language-chart.svg)
 
 ### Tech Stack & Tools
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+![Java, Spring Boot, C#, Docker, Linux](assets/tech-stack.svg)
