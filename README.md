@@ -15,7 +15,7 @@
   <a href="https://github.com/dilanur-koc?tab=repositories"><img src="assets/repositories-glass.svg" alt="GitHub repositories" width="116" height="27" /></a>
 </p>
 
-![Repository languages: Java 50.96%, HTML 19.86%, Python 16.42%, C# 11.39%, JavaScript 0.81%, T-SQL 0.55%](assets/languages-orbit.svg)
+![Repository languages: Java 50.96%, HTML 19.86%, Python 16.42%, C# 11.39%, JavaScript 0.81%, T-SQL 0.55%](assets/languages-orbit-soft.svg)
 
 ### Tech Stack & Tools
 
