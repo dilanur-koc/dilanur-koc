@@ -15,7 +15,7 @@
   <a href="https://github.com/dilanur-koc?tab=repositories"><img src="assets/repositories.svg" alt="GitHub repositories" width="186" height="42" /></a>
 </p>
 
-![Most used languages, repository snapshot: Java 50.96%, HTML 19.86%, Python 16.42%, C# 11.39%, JavaScript 0.81%, T-SQL 0.55%](assets/language-chart.svg)
+![Most used languages, repository snapshot: Java 50.96%, HTML 19.86%, Python 16.42%, C# 11.39%, JavaScript 0.81%, T-SQL 0.55%](assets/language-map.svg)
 
 ### Tech Stack & Tools
 
