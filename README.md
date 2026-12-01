@@ -11,12 +11,12 @@
 </p>
 
 <p>
-  <a href="https://www.linkedin.com/in/dila-nur-koc"><img src="assets/linkedin.svg" alt="LinkedIn" width="148" height="42" /></a>
-  <a href="https://github.com/dilanur-koc?tab=repositories"><img src="assets/repositories.svg" alt="GitHub repositories" width="186" height="42" /></a>
+  <a href="https://www.linkedin.com/in/dila-nur-koc"><img src="assets/linkedin-glass.svg" alt="LinkedIn" width="94" height="27" /></a>
+  <a href="https://github.com/dilanur-koc?tab=repositories"><img src="assets/repositories-glass.svg" alt="GitHub repositories" width="116" height="27" /></a>
 </p>
 
-![Most used languages, repository snapshot: Java 50.96%, HTML 19.86%, Python 16.42%, C# 11.39%, JavaScript 0.81%, T-SQL 0.55%](assets/language-map.svg)
+![Repository languages: Java 50.96%, HTML 19.86%, Python 16.42%, C# 11.39%, JavaScript 0.81%, T-SQL 0.55%](assets/languages-orbit.svg)
 
 ### Tech Stack & Tools
 
-![Java, Spring Boot, C#, Docker, Linux](assets/tech-stack.svg)
+![Java, Spring Boot, C#, Docker, Linux](assets/tech-stack-glass.svg)

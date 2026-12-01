@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="27" viewBox="0 0 94 27" role="img" aria-labelledby="title">
+  <title id="title">LinkedIn</title>
+  <defs>
+    <linearGradient id="glass" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#6AF0F5" stop-opacity=".19"/>
+      <stop offset=".55" stop-color="#468198" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#D78CAE" stop-opacity=".16"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y="1" width="93" height="25" rx="8" fill="url(#glass)"/>
+  <text x="10" y="18.5" fill="#89E4EB" font-family="Arial, sans-serif" font-weight="750" font-size="12.5">in</text>
+  <text x="27" y="18" fill="#DCEBF0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.6" font-weight="620">LinkedIn</text>
+  <path d="M79 16l4.5-4.5m-3.5 0h3.5V15" fill="none" stroke="#DEAFC7" stroke-opacity=".86" stroke-width=".9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="27" viewBox="0 0 116 27" role="img" aria-labelledby="title">
+  <title id="title">Repositories</title>
+  <defs>
+    <linearGradient id="glass" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#6AF0F5" stop-opacity=".13"/>
+      <stop offset=".55" stop-color="#468198" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#D78CAE" stop-opacity=".16"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y="1" width="115" height="25" rx="8" fill="url(#glass)"/>
+  <path d="M10 10.4h3.9l1.6 1.7h5.4v6.1H10z" fill="none" stroke="#89D5E5" stroke-width="1.15" stroke-linejoin="round"/>
+  <text x="27" y="18" fill="#DCEBF0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.6" font-weight="620">Repositories</text>
+  <path d="M101 16l4.5-4.5m-3.5 0h3.5V15" fill="none" stroke="#DEAFC7" stroke-opacity=".86" stroke-width=".9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
