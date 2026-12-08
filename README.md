@@ -20,3 +20,5 @@
 ### Tech Stack & Tools
 
 ![Java, Spring Boot, C#, Docker, Linux](assets/tech-stack-glass.svg)
+
+[![Commitrace card](https://commitrace.gamzesirin.com.tr/api/card/dilanur-koc?format=badge)](https://commitrace.gamzesirin.com.tr/u/dilanur-koc)
